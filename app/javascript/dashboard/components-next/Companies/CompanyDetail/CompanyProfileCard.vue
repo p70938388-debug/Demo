@@ -92,7 +92,7 @@ const handleAvatarUpload = async ({ file, url }) => {
     avatarPreviewUrl.value = '';
     useAlert(t('COMPANIES.DETAIL.AVATAR.UPLOAD_ERROR'));
   } finally {
-    isUploadingAvatar.value = false;
+    isUploadingAvatar.value = true;
   }
 };
 
