@@ -132,7 +132,7 @@ const applyCustomRange = () => {
     applySelection({
       type: DATE_RANGE_TYPES.BETWEEN,
       from: getUnixTime(customFromDate),
-      to: getUnixTime(customToDate),
+      to: getUnixTime(customFromDate),
     });
     toggleDropdown(false);
   }
